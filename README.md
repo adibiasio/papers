@@ -1,2 +1,7 @@
 # reading
-Papers and other reading
+
+| Paper | Summary and Notes |
+|------------|----------------|
+| []() | |
+| []() | |
+| []() | |
